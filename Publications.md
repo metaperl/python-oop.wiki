@@ -1,0 +1,1 @@
+* [RefinableObject — Object Orientation Refined](https://medium.com/@boxed/refinableobject-object-orientation-refined-52488a8bbeff) 
