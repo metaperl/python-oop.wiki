@@ -1,0 +1,21 @@
+100% Python-based object-oriented web development from front to back (database processing to html/js/css rendering) is a possibility in Python thanks to thse libraries. The database side is typically done with SQLAlchemy. The "HTML Alchemy" is done with the libraries below.
+
+# Publications and Presentations
+
+# Libaries
+
+* [Nagare](http://naga.re) 
+* [Reahl](http://www.reahl.org/)
+* [Remi](https://github.com/dddomodossola/remi)
+* [Transcrypt](http://transcrypt.org)
+* [flybywire](https://github.com/thomasantony/flybywire)
+* [PyJS](http://pyjs.org/)
+* [PyBee](https://pybee.org/)
+* [Flexx](https://flexx.readthedocs.io/en/latest/)
+* [Anpylar](https://www.anpylar.com/)
+* [Engel](https://github.com/Dalloriam/engel)
+* [Muntjac](https://github.com/rwl/muntjac) - a (defunct) port of [Vaadin](https://vaadin.com) from Java to Python.
+* [Enaml](http://nucleic.github.io/enaml/docs/get_started/introduction.html)
+* [TheDom](https://github.com/timothycrosley/thedom) by Timothy Crosley
+* [Dominate](https://github.com/Knio/dominate)
+* [Funky Bomb](https://pythonhosted.org/funkybomb/)
