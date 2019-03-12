@@ -8,6 +8,7 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 # Modules
 
+* [enterprython](https://github.com/Dobiasd/enterprython) - Python library providing type-based dependency injection 
 * Dependencies [github](https://github.com/proofit404/dependencies)
 * Autowired [github](https://github.com/allrod5/injectable), [discussion](https://www.reddit.com/r/Python/comments/7vwi61/injectable_autowired_decorator_for_di_and_lazy/)
 * Serum [github](https://github.com/suned/serum)
