@@ -9,3 +9,8 @@
 # Literature
 
 * http://lmgtfy.com/?q=python+design+patterns
+
+# Presentations
+
+* Ariel Ortiz [Design Patterns in Python for the Untrained Eye](https://www.youtube.com/watch?v=o1FZ_Bd4DSM&feature=youtu.be) - PyCon 2019
+
