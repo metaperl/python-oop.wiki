@@ -5,10 +5,11 @@ Providing OO access to Python dictionaries can be important so you can override 
 
 You may read [a comprehensive comparison of them](https://github.com/pohmelie/skin#benchmark).
 
+* Python-Benedict [discussion](https://www.reddit.com/r/Python/comments/c20hu1/pythonbenedict_the_python_dictionary_for_humans/), [github](https://github.com/fabiocaccamo/python-benedict/)
+* dot_access - [discussion](https://www.reddit.com/r/Python/comments/71u3fd/dot_access_makes_going_through_nested_python/), [github](https://github.com/kootenpv/dot_access)
 * [Skin](https://www.reddit.com/r/Python/comments/7ev2lc/suit_yet_another_attributelike_access_to/)
 * [DotMap](https://pypi.python.org/pypi/dotmap) by Chris Redford - [heated discussion](https://www.reddit.com/r/Python/comments/5xn562/dotmap_rocks/)
 * [Box](https://github.com/cdgriffith/Box) by Chris Griffith - [heated discussion](https://www.reddit.com/r/Python/comments/611zmj/introducing_box_python_dictionaries_with/)
-* [dot_access](https://www.reddit.com/r/Python/comments/71u3fd/dot_access_makes_going_through_nested_python/)
 * [Addict](https://github.com/mewwts/addict)
 
 ## Data Querying
