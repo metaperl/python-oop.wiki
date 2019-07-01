@@ -8,6 +8,7 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 # Modules
 
+* Lagom - [discussion](https://www.reddit.com/r/Python/comments/bvx32p/lagom_dependency_injection_container/), [git](https://github.com/meadsteve/lagom)
 * [Dependency Injector](http://python-dependency-injector.ets-labs.org/en/stable/)
 * [enterprython](https://github.com/Dobiasd/enterprython) - Python library providing type-based dependency injection 
 * Dependencies [github](https://github.com/proofit404/dependencies)
