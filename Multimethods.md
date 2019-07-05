@@ -1,4 +1,4 @@
-
+generic functions, pattern matching, multiple-dispatch, etc.
 
 
 * [multimethods on PyPi](https://pypi.python.org/pypi/multimethods/) Robert Kende
@@ -7,3 +7,12 @@
 * [multimethodic](https://github.com/danwerner/multimethodic) by Dan Werner
 * [generic](https://pythonhosted.org/generic/) by Andrey Popp
 * [typeclasses](https://github.com/thejohnfreeman/python-typeclasses).
+
+## Generic Functions / ML-Style Pattern Matching / Lisp-Style CLOS 
+
+* [Reg](http://reg.readthedocs.io/)
+* [Pythfun](https://github.com/sminez/Pythfun)
+* [PyPatt](http://www.grantjenks.com/docs/pypatt-python-pattern-matching/#) by Grant Jenks
+* [PyFPM](https://github.com/martinblech/pyfpm)
+* [PyFNC](https://github.com/jldupont/pyfnc)
+* [Paco](https://github.com/h2non/paco) - coroutine-driven, asynchronous-based generic programming in Python +3.4
