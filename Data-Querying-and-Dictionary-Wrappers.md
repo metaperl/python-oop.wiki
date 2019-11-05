@@ -5,6 +5,7 @@ Providing OO access to Python dictionaries can be important so you can override 
 
 You may read [a comprehensive comparison of them](https://github.com/pohmelie/skin#benchmark).
 
+* Flexdict [github](https://github.com/ozturkberkay/FlexDict), [discussion](https://www.reddit.com/r/Python/comments/dry40d/flexdict_elegantly_nested_python_dictionaries/).
 * Python-Benedict [discussion](https://www.reddit.com/r/Python/comments/c20hu1/pythonbenedict_the_python_dictionary_for_humans/), [github](https://github.com/fabiocaccamo/python-benedict/)
 * dot_access - [discussion](https://www.reddit.com/r/Python/comments/71u3fd/dot_access_makes_going_through_nested_python/), [github](https://github.com/kootenpv/dot_access)
 * [Skin](https://www.reddit.com/r/Python/comments/7ev2lc/suit_yet_another_attributelike_access_to/)
