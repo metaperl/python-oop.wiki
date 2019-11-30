@@ -9,6 +9,7 @@
 * [Remi](https://github.com/dddomodossola/remi)
 * [Transcrypt](http://transcrypt.org)
 * [Brython](https://brython.info/)
+* [Skulpt](http://skulpt.org/)
 * [flybywire](https://github.com/thomasantony/flybywire)
 * [PyJS](http://pyjs.org/)
 * [PyBee](https://pybee.org/)
