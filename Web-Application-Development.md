@@ -21,3 +21,7 @@
 * [TheDom](https://github.com/timothycrosley/thedom) by Timothy Crosley
 * [Dominate](https://github.com/Knio/dominate)
 * [Funky Bomb](https://pythonhosted.org/funkybomb/)
+
+# Python-Inspired Languages
+
+[Rapydscript](https://github.com/atsepkov/RapydScript) and [Rapydscript-NG](https://github.com/kovidgoyal/rapydscript-ng).
