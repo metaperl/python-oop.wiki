@@ -15,8 +15,6 @@
 * [PyBee](https://pybee.org/)
 * [Flexx](https://flexx.readthedocs.io/en/latest/)
 * [Anpylar](https://www.anpylar.com/)
-* [Engel](https://github.com/Dalloriam/engel)
-* [Muntjac](https://github.com/rwl/muntjac) - a (defunct) port of [Vaadin](https://vaadin.com) from Java to Python.
 * [Enaml](http://nucleic.github.io/enaml/docs/get_started/introduction.html)
 * [TheDom](https://github.com/timothycrosley/thedom) by Timothy Crosley
 * [Dominate](https://github.com/Knio/dominate)
@@ -25,3 +23,8 @@
 # Python-Inspired Languages
 
 [Rapydscript](https://github.com/atsepkov/RapydScript) and [Rapydscript-NG](https://github.com/kovidgoyal/rapydscript-ng).
+
+# Dead
+
+* [Engel](https://github.com/Dalloriam/engel)
+* [Muntjac](https://github.com/rwl/muntjac) - a (defunct) port of [Vaadin](https://vaadin.com) from Java to Python.
