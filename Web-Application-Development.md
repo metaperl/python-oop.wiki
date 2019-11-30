@@ -6,6 +6,8 @@
 
 * [Nagare](http://naga.re) 
 * [Reahl](http://www.reahl.org/)
+* [PyBee](https://pybee.org/)
+
 
 # Front-end systems
 
@@ -14,16 +16,19 @@
 * [Brython](https://brython.info/)
 * [Skulpt](http://skulpt.org/)
 * [PyJS](http://pyjs.org/)
-* [PyBee](https://pybee.org/)
 * [Flexx](https://flexx.readthedocs.io/en/latest/)
 * [Enaml](http://nucleic.github.io/enaml/docs/get_started/introduction.html)
-* [TheDom](https://github.com/timothycrosley/thedom) by Timothy Crosley
 * [Dominate](https://github.com/Knio/dominate)
+
+# Other
 * [Funky Bomb](https://pythonhosted.org/funkybomb/)
+* [TheDom](https://github.com/timothycrosley/thedom) by Timothy Crosley
 
 # Python-Inspired Languages
 
 [Rapydscript](https://github.com/atsepkov/RapydScript) and [Rapydscript-NG](https://github.com/kovidgoyal/rapydscript-ng).
+
+
 
 # Dead
 
