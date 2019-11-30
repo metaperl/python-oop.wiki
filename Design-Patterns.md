@@ -1,6 +1,7 @@
 
 # Code
 
+* faif's [python-patterns](https://github.com/faif/python-patterns)
 * PyPattyrn - https://www.reddit.com/r/Python/comments/52lq5v/pypattyrn_a_python_package_i_created_to_make/
 * [Design Pattern Templates for Python.](https://github.com/tylerlaberge/PyPattyrn)
 * [A collection of design patterns/idioms in Python](https://github.com/faif/python-patterns)
