@@ -1,5 +1,10 @@
 Welcome to the python-oop wiki!
 
-# Design Patterns
+The menu has various categories of Python object-oriented programming resources.
 
-[Python Patterns](https://github.com/faif/python-patterns)
+However, because everything in Python is an object - functions, numbers... there really is no limit to what you can find here.
+
+# Highlights
+
+faif's [python-patterns](https://github.com/faif/python-patterns) covers many many things that you find in many, many categories here.
+
