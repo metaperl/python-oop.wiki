@@ -1,1 +1,0 @@
-* generates Python model classes (attrs, dataclasses) based on JSON datasets with typing module support - [Reddit](https://www.reddit.com/r/Python/comments/bgw3hb/_/), [Github](https://github.com/bogdandm/json2python-models).
