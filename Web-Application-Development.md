@@ -8,6 +8,7 @@
 * [Reahl](http://www.reahl.org/)
 * [Remi](https://github.com/dddomodossola/remi)
 * [Transcrypt](http://transcrypt.org)
+* [Brython](https://brython.info/)
 * [flybywire](https://github.com/thomasantony/flybywire)
 * [PyJS](http://pyjs.org/)
 * [PyBee](https://pybee.org/)
