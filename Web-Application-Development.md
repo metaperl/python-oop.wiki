@@ -16,7 +16,6 @@
 * [PyJS](http://pyjs.org/)
 * [PyBee](https://pybee.org/)
 * [Flexx](https://flexx.readthedocs.io/en/latest/)
-* [Anpylar](https://www.anpylar.com/)
 * [Enaml](http://nucleic.github.io/enaml/docs/get_started/introduction.html)
 * [TheDom](https://github.com/timothycrosley/thedom) by Timothy Crosley
 * [Dominate](https://github.com/Knio/dominate)
@@ -27,6 +26,8 @@
 [Rapydscript](https://github.com/atsepkov/RapydScript) and [Rapydscript-NG](https://github.com/kovidgoyal/rapydscript-ng).
 
 # Dead
+
+* [Anpylar](https://www.anpylar.com/) might be be inactive. [Let's see](https://github.com/anpylar/anpylar/issues/10)
 
 * [flybywire](https://github.com/thomasantony/flybywire)
 * [Engel](https://github.com/Dalloriam/engel)
