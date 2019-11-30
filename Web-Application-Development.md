@@ -10,7 +10,6 @@
 * [Transcrypt](http://transcrypt.org)
 * [Brython](https://brython.info/)
 * [Skulpt](http://skulpt.org/)
-* [PySimpleGUI](https://pysimplegui.readthedocs.io)
 * [flybywire](https://github.com/thomasantony/flybywire)
 * [PyJS](http://pyjs.org/)
 * [PyBee](https://pybee.org/)
