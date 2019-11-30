@@ -5,6 +5,7 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 * [Dependency Injection in Python: The Java Guy's Perspective](https://www.reddit.com/r/Python/comments/a7y2ng/dependency_injection_in_python_the_java_guys/)
 
+* [Three Techniques Inversion of Control, in Python](https://www.reddit.com/r/Python/comments/co1hzo/three_techniques_inversion_of_control_in_python/)
 
 # Modules
 
