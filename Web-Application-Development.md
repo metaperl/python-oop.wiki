@@ -15,14 +15,16 @@
 * [Transcrypt](http://transcrypt.org)
 * [Brython](https://brython.info/)
 * [Skulpt](http://skulpt.org/)
-* [PyJS](http://pyjs.org/)
+* [PyJS](http://pyjs.org/) (aka Pyjamas)
 * [Flexx](https://flexx.readthedocs.io/en/latest/)
-* [Enaml](http://nucleic.github.io/enaml/docs/get_started/introduction.html)
-* [Dominate](https://github.com/Knio/dominate)
 
-# Other
+# HTML Generation
+
 * [Funky Bomb](https://pythonhosted.org/funkybomb/)
 * [TheDom](https://github.com/timothycrosley/thedom) by Timothy Crosley
+* [Dominate](https://github.com/Knio/dominate)
+* meld3
+
 
 # Python-Inspired Languages
 
