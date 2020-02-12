@@ -13,7 +13,7 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 * [pinject](https://github.com/google/pinject) by Google.
 * [inject](https://github.com/ivankorobkov/python-inject) by Ivan Korobkov
-* Lagom - [discussion](https://www.reddit.com/r/Python/comments/bvx32p/lagom_dependency_injection_container/), [git](https://github.com/meadsteve/lagom)
+* Lagom - Type based, auto-wiring, minimal DI container [discussion](https://www.reddit.com/r/Python/comments/bvx32p/lagom_dependency_injection_container/), [git](https://github.com/meadsteve/lagom)
 * ETS Lab's [Dependency Injector](http://python-dependency-injector.ets-labs.org/en/stable/)
 * [enterprython](https://github.com/Dobiasd/enterprython) - Python library providing type-based dependency injection 
 * The DRY-PYTHON group has a dependencies module, named, um [dependencies](https://github.com/dry-python/dependencies) and thank god its "dependences for humans."
