@@ -1,4 +1,10 @@
-generic functions, pattern matching, multiple-dispatch, etc.
+# Runtype
+
+Type-safe dataclasses and multiple-dispatch for Python.
+https://github.com/erezsh/runtype
+
+
+# generic functions, pattern matching, multiple-dispatch, etc.
 
 * https://github.com/mrocklin/multipledispatch/
 * [multimethods on PyPi](https://pypi.python.org/pypi/multimethods/) Robert Kende
