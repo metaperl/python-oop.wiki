@@ -8,3 +8,4 @@ However, because everything in Python is an object - functions, numbers... there
 
 faif's [python-patterns](https://github.com/faif/python-patterns) covers many many things that you find in many, many categories here.
 
+* Plugin-oriented programming - https://www.reddit.com/r/Python/comments/e5i895/an_interview_about_plugin_oriented_programming_as/
