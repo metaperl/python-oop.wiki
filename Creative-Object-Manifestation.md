@@ -4,3 +4,4 @@
 
 * Gata - extended dataclasses for python (built-in validation/serialisation/deserialisation) - https://www.reddit.com/r/Python/comments/em6jpq/gata_extended_dataclasses_for_python_builtin/
 
+* Classforge - https://classforge.io
