@@ -11,6 +11,8 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 # Modules
 
+## ETS Lab's [Dependency Injector](http://python-dependency-injector.ets-labs.org/en/stable/)
+
 ## lagom
 Type based, auto-wiring, minimal DI container.
 * [discussion](https://www.reddit.com/r/Python/comments/bvx32p/lagom_dependency_injection_container/),
@@ -18,9 +20,10 @@ Type based, auto-wiring, minimal DI container.
 * [git](https://github.com/meadsteve/lagom)
 
 ## Others
+* https://github.com/BradLewis/simple-injection
 * [pinject](https://github.com/google/pinject) by Google.
 * [inject](https://github.com/ivankorobkov/python-inject) by Ivan Korobkov
-* ETS Lab's [Dependency Injector](http://python-dependency-injector.ets-labs.org/en/stable/)
+
 * [enterprython](https://github.com/Dobiasd/enterprython) - Python library providing type-based dependency injection 
 * The DRY-PYTHON group has a dependencies module, named, um [dependencies](https://github.com/dry-python/dependencies) and thank god its "dependences for humans."
 * Autowired [github](https://github.com/allrod5/injectable), [discussion](https://www.reddit.com/r/Python/comments/7vwi61/injectable_autowired_decorator_for_di_and_lazy/)
