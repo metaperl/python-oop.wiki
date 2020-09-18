@@ -20,7 +20,7 @@ Type based, auto-wiring, minimal DI container.
 * [git](https://github.com/meadsteve/lagom)
 
 ## Others
-* https://github.com/BradLewis/simple-injection
+* [Simple Injection](https://github.com/BradLewis/simple-injection) 
 * [pinject](https://github.com/google/pinject) by Google.
 * [inject](https://github.com/ivankorobkov/python-inject) by Ivan Korobkov
 
