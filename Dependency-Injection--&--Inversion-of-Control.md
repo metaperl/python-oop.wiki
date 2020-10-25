@@ -13,6 +13,14 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 ## ETS Lab's [Dependency Injector](http://python-dependency-injector.ets-labs.org/en/stable/)
 
+## Injector
+
+[GitHub](https://github.com/alecthomas/injector)
+
+[Docs](http://injector.readthedocs.io/en/latest/)
+
+and any thanks to [the maintainer](https://github.com/jstasiak) for his [issue report](https://github.com/metaperl/python-oop/issues/2).
+
 ## lagom
 Type based, auto-wiring, minimal DI container.
 * [discussion](https://www.reddit.com/r/Python/comments/bvx32p/lagom_dependency_injection_container/),
@@ -29,7 +37,6 @@ Type based, auto-wiring, minimal DI container.
 * Autowired [github](https://github.com/allrod5/injectable), [discussion](https://www.reddit.com/r/Python/comments/7vwi61/injectable_autowired_decorator_for_di_and_lazy/)
 * Serum [github](https://github.com/suned/serum)
 * Picobox: [Discussion](https://www.reddit.com/r/Python/comments/7l0yfr/picobox_opinionated_dependency_injection/?utm_content=comments&utm_medium=hot&utm_source=reddit&utm_name=Python), [Docs](http://picobox.readthedocs.com)
-* Injector [GitHub](https://github.com/alecthomas/injector), [Docs](http://injector.readthedocs.io/en/latest/)
 * [Siringa](https://github.com/h2non/siringa)
 * [Give Me](https://github.com/steinitzu/giveme)
 * [ainject](https://github.com/pohmelie/ainject)
