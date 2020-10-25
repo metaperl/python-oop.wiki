@@ -15,11 +15,10 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 ## Injector
 
-[GitHub](https://github.com/alecthomas/injector)
+* [GitHub](https://github.com/alecthomas/injector)
+* [Docs](http://injector.readthedocs.io/en/latest/)
 
-[Docs](http://injector.readthedocs.io/en/latest/)
-
-and any thanks to [the maintainer](https://github.com/jstasiak) for his [issue report](https://github.com/metaperl/python-oop/issues/2).
+And many thanks to [the maintainer](https://github.com/jstasiak) for his [issue report](https://github.com/metaperl/python-oop/issues/2).
 
 ## lagom
 Type based, auto-wiring, minimal DI container.
