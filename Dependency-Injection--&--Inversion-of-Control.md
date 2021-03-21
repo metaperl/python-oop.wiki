@@ -9,6 +9,8 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 * [Three Techniques Inversion of Control, in Python](https://www.reddit.com/r/Python/comments/co1hzo/three_techniques_inversion_of_control_in_python/)
 
+* From [this reddit discussion](https://www.reddit.com/r/Python/comments/m9yc35/dependency_injection_and_python/), I found the video [Import as an antipattern - Demystifying Dependency Injection in modern Python](https://www.youtube.com/watch?v=qkGxy4c64Jg)
+
 # Modules
 
 ## ETS Lab's [Dependency Injector](http://python-dependency-injector.ets-labs.org/en/stable/)
