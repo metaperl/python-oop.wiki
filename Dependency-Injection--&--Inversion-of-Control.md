@@ -26,13 +26,19 @@ Type based, auto-wiring, minimal DI container.
 * [Discussion 2](https://www.reddit.com/r/Python/comments/ez8jpg/types_and_dependency_injection_in_python/)
 * [git](https://github.com/meadsteve/lagom)
 
+## Dependencies (not the only one)
+
+https://pypi.org/project/dependencies/
+
+## Inject by Ivan Korobkov
+
+* [inject](https://github.com/ivankorobkov/python-inject) 
+
+
 ## Others
 * [Simple Injection](https://github.com/BradLewis/simple-injection) 
 * [pinject](https://github.com/google/pinject) by Google.
-* [inject](https://github.com/ivankorobkov/python-inject) by Ivan Korobkov
-
 * [enterprython](https://github.com/Dobiasd/enterprython) - Python library providing type-based dependency injection 
-* The DRY-PYTHON group has a dependencies module, named, um [dependencies](https://github.com/dry-python/dependencies) and thank god its "dependences for humans."
 * Autowired [github](https://github.com/allrod5/injectable), [discussion](https://www.reddit.com/r/Python/comments/7vwi61/injectable_autowired_decorator_for_di_and_lazy/)
 * Serum [github](https://github.com/suned/serum)
 * Picobox: [Discussion](https://www.reddit.com/r/Python/comments/7l0yfr/picobox_opinionated_dependency_injection/?utm_content=comments&utm_medium=hot&utm_source=reddit&utm_name=Python), [Docs](http://picobox.readthedocs.com)
