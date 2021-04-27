@@ -29,7 +29,10 @@ And many thanks to [the maintainer](https://github.com/jstasiak) for his [issue 
 * [Github](https://github.com/kodemore/kink)
 * [Discussion](https://www.reddit.com/r/Python/comments/mzhsnu/dependency_injection_made_simple_in_python/)
 
-Very novel use of dictionaries.
+### Features
+
+Very novel use of dictionaries creates a global dependency space, requiring you to be careful of name-trampling between dependencies you wish to inject.
+Also uses strings for dictionary keys of the dependency-injection. Compare with dictionaries in [ets-lab's DI package](https://python-dependency-injector.ets-labs.org/) which uses object attributes as dictionary keys of the dependency-injection.
 
 ## lagom
 
