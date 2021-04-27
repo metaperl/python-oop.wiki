@@ -31,7 +31,8 @@ And many thanks to [the maintainer](https://github.com/jstasiak) for his [issue 
 
 ### Features
 
-Very novel use of dictionaries creates a global dependency space, requiring you to be careful of name-trampling between dependencies you wish to inject.
+Very novel use of dictionaries creates a global dependency space, requiring you to be careful of name-trampling between dependency containers. Compare with the [encapsulation of dependency containers offered by ETS lab's DI package](https://python-dependency-injector.ets-labs.org/examples/application-multiple-containers.html#application-multiple-containers).
+
 Also uses strings for dictionary keys of the dependency-injection. Compare with dictionaries in [ets-lab's DI package](https://python-dependency-injector.ets-labs.org/) which uses object attributes as dictionary keys of the dependency-injection.
 
 ## lagom
