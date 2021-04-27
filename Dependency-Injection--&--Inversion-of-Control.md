@@ -15,6 +15,8 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 ## ETS Lab's [Dependency Injector](http://python-dependency-injector.ets-labs.org/en/stable/)
 
+This is the oldest solution and integrates with their [other offerings](https://ets-labs.org/).
+
 ## Injector
 
 * [GitHub](https://github.com/alecthomas/injector)
@@ -22,7 +24,15 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 And many thanks to [the maintainer](https://github.com/jstasiak) for his [issue report](https://github.com/metaperl/python-oop/issues/2).
 
+## kink
+
+* [Github](https://github.com/kodemore/kink)
+* [Discussion](https://www.reddit.com/r/Python/comments/mzhsnu/dependency_injection_made_simple_in_python/)
+
+Very novel use of dictionaries.
+
 ## lagom
+
 Type based, auto-wiring, minimal DI container.
 * [discussion](https://www.reddit.com/r/Python/comments/bvx32p/lagom_dependency_injection_container/),
 * [Discussion 2](https://www.reddit.com/r/Python/comments/ez8jpg/types_and_dependency_injection_in_python/)
