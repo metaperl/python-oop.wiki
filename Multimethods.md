@@ -6,6 +6,7 @@ https://github.com/erezsh/runtype
 
 # generic functions, pattern matching, multiple-dispatch, etc.
 
+* Plum - https://github.com/wesselb/plum - https://www.reddit.com/r/Python/comments/v9d6pm/github_wesselbplum_multiple_dispatch_in_python/
 * https://github.com/mrocklin/multipledispatch/
 * [multimethods on PyPi](https://pypi.python.org/pypi/multimethods/) Robert Kende
 * [multimethods on github](https://github.com/weissjeffm/multimethods) Jeff Weiss
