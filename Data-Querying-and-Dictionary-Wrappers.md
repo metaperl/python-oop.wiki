@@ -5,6 +5,8 @@ Providing OO access to Python dictionaries can be important so you can override 
 
 You may read [a comprehensive comparison of them](https://github.com/pohmelie/skin#benchmark).
 
+* https://github.com/AzorianSolutions/reflective
+* https://github.com/perfecto25/dictor
 * [dotty-dict](https://dotty-dict.readthedocs.io/en/latest/index.html)  .. [discussion](https://www.reddit.com/r/learnpython/comments/ja8b21/trying_to_use_dottydict_but_the_documented/)
 * Flexdict [github](https://github.com/ozturkberkay/FlexDict), [discussion](https://www.reddit.com/r/Python/comments/dry40d/flexdict_elegantly_nested_python_dictionaries/).
 * DPath [github](https://github.com/akesterson/dpath-python).
