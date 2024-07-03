@@ -1,9 +1,12 @@
 As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjectionPattern), we see that [there are quite a few on PyPi](https://pypi.python.org/pypi?%3Aaction=search&term=dependency+injection). The ones listed below appear to have active userbases and code maintainers.
 
+# Discussion
+
+
+* [Suggestions for dependency injection / IoC container libraries](https://www.reddit.com/r/Python/comments/1dufilw/suggestions_for_dependency_injection_ioc/)
 
 # Articles
 
-* [Suggestions for dependency injection / IoC container libraries](https://www.reddit.com/r/Python/comments/1dufilw/suggestions_for_dependency_injection_ioc/)
 
 * [Dependency Injection with Pinject](https://blog.pepy.tech/python/patterns/2019/12/21/dependency-injection-with-pinject.html) 
 
