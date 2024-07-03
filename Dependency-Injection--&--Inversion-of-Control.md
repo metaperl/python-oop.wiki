@@ -3,6 +3,8 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 # Articles
 
+* [Suggestions for dependency injection / IoC container libraries](https://www.reddit.com/r/Python/comments/1dufilw/suggestions_for_dependency_injection_ioc/)
+
 * [Dependency Injection with Pinject](https://blog.pepy.tech/python/patterns/2019/12/21/dependency-injection-with-pinject.html) 
 
 * [Dependency Injection in Python: The Java Guy's Perspective](https://www.reddit.com/r/Python/comments/a7y2ng/dependency_injection_in_python_the_java_guys/)
