@@ -13,6 +13,7 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 # Modules (ordered by recency of updates... ideally)
 
+* [punq](https://github.com/bobthemighty/punq)
 * [inject](https://github.com/ivankorobkov/python-inject) 
 * [dependencies](https://pypi.org/project/dependencies/)
 * lagom [discussion](https://www.reddit.com/r/Python/comments/bvx32p/lagom_dependency_injection_container/), [Discussion 2](https://www.reddit.com/r/Python/comments/ez8jpg/types_and_dependency_injection_in_python/), [git](https://github.com/meadsteve/lagom)
