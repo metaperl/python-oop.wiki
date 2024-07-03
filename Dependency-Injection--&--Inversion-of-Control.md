@@ -130,6 +130,7 @@ https://pypi.org/project/dependencies/
 
 
 ## Others
+* [dishka](https://github.com/reagento/dishka)
 * [Simple Injection](https://github.com/BradLewis/simple-injection) 
 * [pinject](https://github.com/google/pinject) by Google.
 * [enterprython](https://github.com/Dobiasd/enterprython) - Python library providing type-based dependency injection 
