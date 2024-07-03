@@ -18,6 +18,7 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 # Modules (ordered by recency of updates... ideally)
 
+* picodi [discussion](https://www.reddit.com/r/Python/comments/1cuz4kw/picodi_simplifying_dependency_injection_in_python/)
 * magic-di - [discussion](https://www.reddit.com/r/Python/comments/1bz3tyq/magicdi_dependency_injector_with_minimal/)
 * [punq](https://github.com/bobthemighty/punq)
 * [inject](https://github.com/ivankorobkov/python-inject) 
