@@ -18,7 +18,7 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 
 # Modules (ordered by recency of updates... ideally)
 
-* Dishka [discussion](https://www.reddit.com/r/Python/comments/1e02ay9/dishka_cute_diframework_with_scopes_and_control/)
+* Dishka [discussion](https://www.reddit.com/r/Python/comments/1e02ay9/dishka_cute_diframework_with_scopes_and_control/), [github](https://github.com/reagento/dishka)
 * picodi [discussion](https://www.reddit.com/r/Python/comments/1cuz4kw/picodi_simplifying_dependency_injection_in_python/)
 * magic-di - [discussion](https://www.reddit.com/r/Python/comments/1bz3tyq/magicdi_dependency_injector_with_minimal/)
 * [punq](https://github.com/bobthemighty/punq)
@@ -29,7 +29,6 @@ As discussed in [the python wiki](https://wiki.python.org/moin/DependencyInjecti
 * [Injector](https://github.com/alecthomas/injector)
 * [Diator](https://akhundmurad.github.io/diator/)
 * ETS Lab's [Dependency Injector](http://python-dependency-injector.ets-labs.org/en/stable/)
-* [dishka](https://github.com/reagento/dishka)
 * [Simple Injection](https://github.com/BradLewis/simple-injection) 
 * [pinject](https://github.com/google/pinject) by Google.
 * [enterprython](https://github.com/Dobiasd/enterprython) - Python library providing type-based dependency injection 
